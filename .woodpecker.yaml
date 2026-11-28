@@ -7,14 +7,14 @@ when:
 
 steps:
   - name: check
-    image: 127.0.0.1:5000/factory-ci-node@sha256:68128c792f108080e955708e1d442f2b13bf22d0ea2254bad24663b3a8a0cc8c
+    image: 127.0.0.1:5000/factory-ci-node@sha256:ee76a0b8e43623b24f20eaceb8a8ad6eac2fd97e135b0516532f842293584a76
     commands:
       - factory-ci check
     environment:
       DATABASE_URL: postgres://factory:factory@postgres:5432/factory
 
   - name: release-build
-    image: 127.0.0.1:5000/factory-ci-node@sha256:68128c792f108080e955708e1d442f2b13bf22d0ea2254bad24663b3a8a0cc8c
+    image: 127.0.0.1:5000/factory-ci-node@sha256:ee76a0b8e43623b24f20eaceb8a8ad6eac2fd97e135b0516532f842293584a76
     commands:
       - factory-ci release build
     when:
@@ -22,7 +22,7 @@ steps:
         branch: main
 
   - name: release-journey
-    image: 127.0.0.1:5000/factory-ci-node@sha256:68128c792f108080e955708e1d442f2b13bf22d0ea2254bad24663b3a8a0cc8c
+    image: 127.0.0.1:5000/factory-ci-node@sha256:ee76a0b8e43623b24f20eaceb8a8ad6eac2fd97e135b0516532f842293584a76
     commands:
       - factory-ci release journey
     when:
@@ -30,7 +30,7 @@ steps:
         branch: main
 
   - name: release-push
-    image: 127.0.0.1:5000/factory-ci-node@sha256:68128c792f108080e955708e1d442f2b13bf22d0ea2254bad24663b3a8a0cc8c
+    image: 127.0.0.1:5000/factory-ci-node@sha256:ee76a0b8e43623b24f20eaceb8a8ad6eac2fd97e135b0516532f842293584a76
     commands:
       - factory-ci release push
     environment:
@@ -41,7 +41,7 @@ steps:
         branch: main
 
   - name: deploy
-    image: 127.0.0.1:5000/factory-ci-node@sha256:68128c792f108080e955708e1d442f2b13bf22d0ea2254bad24663b3a8a0cc8c
+    image: 127.0.0.1:5000/factory-ci-node@sha256:ee76a0b8e43623b24f20eaceb8a8ad6eac2fd97e135b0516532f842293584a76
     commands:
       - factory-ci deploy
     environment:
@@ -52,7 +52,7 @@ steps:
         branch: main
 
   - name: verify
-    image: 127.0.0.1:5000/factory-ci-node@sha256:68128c792f108080e955708e1d442f2b13bf22d0ea2254bad24663b3a8a0cc8c
+    image: 127.0.0.1:5000/factory-ci-node@sha256:ee76a0b8e43623b24f20eaceb8a8ad6eac2fd97e135b0516532f842293584a76
     commands:
       - factory-ci verify
     when:
@@ -60,7 +60,7 @@ steps:
         branch: main
 
   - name: confirm
-    image: 127.0.0.1:5000/factory-ci-node@sha256:68128c792f108080e955708e1d442f2b13bf22d0ea2254bad24663b3a8a0cc8c
+    image: 127.0.0.1:5000/factory-ci-node@sha256:ee76a0b8e43623b24f20eaceb8a8ad6eac2fd97e135b0516532f842293584a76
     commands:
       - factory-ci deploy confirm
     environment:
@@ -71,7 +71,7 @@ steps:
         branch: main
 
   - name: rollback
-    image: 127.0.0.1:5000/factory-ci-node@sha256:68128c792f108080e955708e1d442f2b13bf22d0ea2254bad24663b3a8a0cc8c
+    image: 127.0.0.1:5000/factory-ci-node@sha256:ee76a0b8e43623b24f20eaceb8a8ad6eac2fd97e135b0516532f842293584a76
     commands:
       - factory-ci rollback if-failed
     environment:
