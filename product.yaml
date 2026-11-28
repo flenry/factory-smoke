@@ -12,7 +12,7 @@ deploy:
   hostname: factory-smoke.cedr1c.dev
 factory:
   version: 0.1.0
-  ciImage: 127.0.0.1:5000/factory-ci-node@sha256:68128c792f108080e955708e1d442f2b13bf22d0ea2254bad24663b3a8a0cc8c
+  ciImage: 127.0.0.1:5000/factory-ci-node@sha256:ee76a0b8e43623b24f20eaceb8a8ad6eac2fd97e135b0516532f842293584a76
   modules:
     - name: ui
       version: 0.1.0
